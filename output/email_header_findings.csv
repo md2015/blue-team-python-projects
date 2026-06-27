@@ -1,0 +1,9 @@
+field,value,meaning
+From,Example Brand <security@brand-example.test>,Visible sender. Compare with authentication.
+Reply-To,helpdesk-verify@example-support.test,Review when different from visible sender.
+Return-Path,<bounce@updates.example-mail.test>,Bounce path. Check domain alignment.
+SPF,fail,Allowed sending server check.
+DKIM,pass,Header signature check.
+DMARC,fail,Alignment and domain policy check.
+Received hop count,1,Long or strange routing may need review.
+Received IPs,203.0.113.77,Validate with trusted mail gateway logs.

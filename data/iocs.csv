@@ -1,0 +1,4 @@
+indicator,type,severity
+203.0.113.77,ip,high
+strange-bonus-verify.xyz,domain,medium
+secure-update-login.example.com,domain,medium

@@ -1,0 +1,4 @@
+asset_id,cve,cvss,known_exploit
+A100,CVE-2026-0001,9.8,yes
+A200,CVE-2026-0002,6.5,no
+A300,CVE-2026-0003,8.1,yes

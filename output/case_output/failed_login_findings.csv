@@ -1,0 +1,3 @@
+source_ip,failed_count,unique_users,verdict,reason
+203.0.113.77,3,3,Alert,Repeated failed logins
+192.0.2.15,1,1,Watch,Below threshold

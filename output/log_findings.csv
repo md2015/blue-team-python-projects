@@ -1,0 +1,6 @@
+line_number,timestamp,ips,username,keywords,message
+1,Jun 25 09:14:01,203.0.113.77,invalid,failed password; invalid user,Jun 25 09:14:01 web01 sshd[1011]: Failed password for invalid user admin from 203.0.113.77 port 53321 ssh2
+2,Jun 25 09:14:08,203.0.113.77,root,failed password; root,Jun 25 09:14:08 web01 sshd[1018]: Failed password for root from 203.0.113.77 port 53325 ssh2
+3,Jun 25 09:14:13,203.0.113.77,devops,failed password,Jun 25 09:14:13 web01 sshd[1021]: Failed password for devops from 203.0.113.77 port 53327 ssh2
+4,Jun 25 09:15:02,,user,sudo; root,Jun 25 09:15:02 web01 sudo: pam_unix(sudo:session): session opened for user root by samira(uid=1002)
+5,Jun 25 09:18:22,192.0.2.15,backup,failed password,Jun 25 09:18:22 web01 sshd[1102]: Failed password for backup from 192.0.2.15 port 44000 ssh2

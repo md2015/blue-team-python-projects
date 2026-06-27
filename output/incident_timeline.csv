@@ -1,0 +1,58 @@
+timestamp,source_file,summary,context
+Jun 25 09:14:01,log_findings.csv,1 | Jun 25 09:14:01 | 203.0.113.77 | invalid | failed password; invalid user,Jun 25 09:14:01 web01 sshd[1011]: Failed password for invalid user admin from 203.0.113.77 port 53321 ssh2
+Jun 25 09:14:08,log_findings.csv,2 | Jun 25 09:14:08 | 203.0.113.77 | root | failed password; root,Jun 25 09:14:08 web01 sshd[1018]: Failed password for root from 203.0.113.77 port 53325 ssh2
+Jun 25 09:14:13,log_findings.csv,3 | Jun 25 09:14:13 | 203.0.113.77 | devops | failed password,Jun 25 09:14:13 web01 sshd[1021]: Failed password for devops from 203.0.113.77 port 53327 ssh2
+Jun 25 09:15:02,log_findings.csv,4 | Jun 25 09:15:02 | user | sudo; root,Jun 25 09:15:02 web01 sudo: pam_unix(sudo:session): session opened for user root by samira(uid=1002)
+Jun 25 09:18:22,log_findings.csv,5 | Jun 25 09:18:22 | 192.0.2.15 | backup | failed password,Jun 25 09:18:22 web01 sshd[1102]: Failed password for backup from 192.0.2.15 port 44000 ssh2
+2026-06-25 09:11:00,windows_triage.csv,2026-06-25 09:11:00 | WIN-CLIENT01 | 4625 | Failed logon | Medium,An account failed to log on
+2026-06-25 09:13:00,windows_triage.csv,2026-06-25 09:13:00 | WIN-CLIENT01 | 4672 | Special privileges assigned | High,Special privileges assigned to new logon
+2026-06-25 09:20:00,windows_triage.csv,2026-06-25 09:20:00 | WIN-CLIENT01 | 1102 | Audit log cleared | High,The audit log was cleared
+,baseline.csv,assets.csv | 190 | bb3a2e2c97edd268817701e09e2c5fc6d88fa99e0356aa8f1704a5b970bab4b5,
+,baseline.csv,case_study/auth.log | 489 | 270aa19c1b944baf84f55edc7fd62b02440924b3d6082efef7c6716db151ada3,
+,baseline.csv,case_study/iocs.csv | 130 | 45bdc5de5cd0246e25342ca38e90444ea6b44e7a60e8b579ac879f5697cd345e,
+,baseline.csv,case_study/proxy.log | 324 | 0227b3d80e80576c4870a2e39e8bf7de01403aff080c54831c5ab58fc6314fec,
+,baseline.csv,case_study/web.log | 200 | d44fd44b7479d95746fbb35aa0ec88ad50c4529a2944f478a422ff73f6d272dc,
+,baseline.csv,controls.csv | 229 | 489a73da54292199c46491cef4ef312e551fc45a12ce07a8d42d44794c123122,
+,baseline.csv,evidence.csv | 148 | 89ef51df24cb837573550cfc894f42b6f3299d3e6c2ab4734a3096dfcf75b15a,
+,baseline.csv,iocs.csv | 130 | 45bdc5de5cd0246e25342ca38e90444ea6b44e7a60e8b579ac879f5697cd345e,
+,baseline.csv,ip_list.txt | 48 | 88fd977e70e88ca6cfe44d38b245e475e3c093172a7a7a87ac23648dbde7e2b9,
+,baseline.csv,local_threat_feed.csv | 196 | 63b97eae181e46f3c6eb68e783eff99f7f47ed03fc27656a2509fea826938d02,
+,baseline.csv,safe_sample.bin | 110 | 8d03653000a6bd5b2abc57b3d710f8b308240e89317d931782c22ebea49648e3,
+,baseline.csv,sample_auth.log | 489 | 270aa19c1b944baf84f55edc7fd62b02440924b3d6082efef7c6716db151ada3,
+,baseline.csv,sample_email.eml | 561 | d437488c81230374b254e456ea108c17068edc7f7fc08c4fe9d053ae25c94d0d,
+,baseline.csv,sample_proxy.log | 324 | 0227b3d80e80576c4870a2e39e8bf7de01403aff080c54831c5ab58fc6314fec,
+,baseline.csv,vulnerabilities.csv | 112 | 46b99ba8e804e9a0f55b4b3da9c09f3263cfb55945f556a13ca45b302b2349e6,
+,baseline.csv,windows_events.csv | 288 | 0131ed89b6285a395b370e8fde4eaaf3f52e98c8156435e25708905ce5a5bce1,
+,email_header_findings.csv,From | Example Brand <security@brand-example.test> | Visible sender. Compare with authentication.,
+,email_header_findings.csv,Reply-To | helpdesk-verify@example-support.test | Review when different from visible sender.,
+,email_header_findings.csv,Return-Path | <bounce@updates.example-mail.test> | Bounce path. Check domain alignment.,
+,email_header_findings.csv,SPF | fail | Allowed sending server check.,
+,email_header_findings.csv,DKIM | pass | Header signature check.,
+,email_header_findings.csv,DMARC | fail | Alignment and domain policy check.,
+,email_header_findings.csv,Received hop count | 1 | Long or strange routing may need review.,
+,email_header_findings.csv,Received IPs | 203.0.113.77 | Validate with trusted mail gateway logs.,
+,failed_login_findings.csv,203.0.113.77 | 3 | 3 | Alert | Repeated failed logins,
+,failed_login_findings.csv,192.0.2.15 | 1 | 1 | Watch | Below threshold,
+,ioc_matches.csv,data/case_study/auth.log | 1 | 203.0.113.77 | ip | high,Jun 25 09:14:01 web01 sshd[1011]: Failed password for invalid user admin from 203.0.113.77 port 53321 ssh2
+,ioc_matches.csv,data/case_study/auth.log | 2 | 203.0.113.77 | ip | high,Jun 25 09:14:08 web01 sshd[1018]: Failed password for root from 203.0.113.77 port 53325 ssh2
+,ioc_matches.csv,data/case_study/auth.log | 3 | 203.0.113.77 | ip | high,Jun 25 09:14:13 web01 sshd[1021]: Failed password for devops from 203.0.113.77 port 53327 ssh2
+,ioc_matches.csv,data/case_study/iocs.csv | 2 | 203.0.113.77 | ip | high,"203.0.113.77,ip,high"
+,ioc_matches.csv,data/case_study/iocs.csv | 3 | strange-bonus-verify.xyz | domain | medium,"strange-bonus-verify.xyz,domain,medium"
+,ioc_matches.csv,data/case_study/iocs.csv | 4 | secure-update-login.example.com | domain | medium,"secure-update-login.example.com,domain,medium"
+,ioc_matches.csv,data/case_study/proxy.log | 1 | secure-update-login.example.com | domain | medium,2026-06-25 09:17:02 user=samira src=10.10.5.23 url=https://secure-update-login.example.com/session?id=443 status=200
+,ioc_matches.csv,data/case_study/proxy.log | 3 | strange-bonus-verify.xyz | domain | medium,2026-06-25 09:19:33 user=samira src=10.10.5.23 url=http://strange-bonus-verify.xyz/download status=302
+,ioc_matches.csv,data/case_study/web.log | 1 | 203.0.113.77 | ip | high,2026-06-25 09:17:01 web01 203.0.113.77 GET /login 401 user=admin
+,ioc_matches.csv,data/case_study/web.log | 2 | 203.0.113.77 | ip | high,2026-06-25 09:17:08 web01 203.0.113.77 GET /login 401 user=root
+,ip_reputation_findings.csv,203.0.113.77 | private | Yes | 85 | Repeated failed logins in lab data,
+,ip_reputation_findings.csv,198.51.100.24 | private | No | 5 | Private address. Check asset ownership.,
+,ip_reputation_findings.csv,10.10.5.23 | private | No | 5 | Private address. Check asset ownership.,
+,ip_reputation_findings.csv,not-an-ip | invalid | No | 0 | Invalid IP,
+,strings_findings.csv,1 | Review | Indicator style string | Safe training file http://strange-bonus-verify.xyz powershell -enc AAAA api_key=training_only,
+,strings_findings.csv,2 | Normal | Readable string | nothing executes,
+,url_dns_evidence.csv,secure-update-login.example.com | url_domain | 1 | 20 | lure wording,https://secure-update-login.example.com/session?id=443
+,url_dns_evidence.csv,secure-update-login.example.com | domain | 1 | 20 | lure wording,secure-update-login.example.com
+,url_dns_evidence.csv,docs.python.org | url_domain | 2 | 0 | no simple flag,https://docs.python.org/3/library/csv.html
+,url_dns_evidence.csv,docs.python.org | domain | 2 | 0 | no simple flag,docs.python.org
+,url_dns_evidence.csv,csv.html | domain | 2 | 0 | no simple flag,csv.html
+,url_dns_evidence.csv,strange-bonus-verify.xyz | url_domain | 3 | 45 | review TLD; lure wording,http://strange-bonus-verify.xyz/download
+,url_dns_evidence.csv,strange-bonus-verify.xyz | domain | 3 | 45 | review TLD; lure wording,strange-bonus-verify.xyz

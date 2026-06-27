@@ -1,0 +1,4 @@
+control_id,control_name,framework,owner,status,gap,next_step
+AC-01,Access control policy,Internal Security,Security Manager,Complete,No,Review next quarter
+IR-04,Incident handling process,Internal Security,SOC Lead,Partial,Yes,Add tabletop exercise evidence
+CM-02,Baseline configuration,Internal Security,Infrastructure Lead,Missing,Yes,Collect baseline evidence

@@ -1,0 +1,8 @@
+indicator,kind,line,score,reason,raw
+secure-update-login.example.com,url_domain,1,20,lure wording,https://secure-update-login.example.com/session?id=443
+secure-update-login.example.com,domain,1,20,lure wording,secure-update-login.example.com
+docs.python.org,url_domain,2,0,no simple flag,https://docs.python.org/3/library/csv.html
+docs.python.org,domain,2,0,no simple flag,docs.python.org
+csv.html,domain,2,0,no simple flag,csv.html
+strange-bonus-verify.xyz,url_domain,3,45,review TLD; lure wording,http://strange-bonus-verify.xyz/download
+strange-bonus-verify.xyz,domain,3,45,review TLD; lure wording,strange-bonus-verify.xyz

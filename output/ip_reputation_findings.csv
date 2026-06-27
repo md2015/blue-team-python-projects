@@ -1,0 +1,5 @@
+ip,scope,feed_hit,risk_score,reason
+203.0.113.77,private,Yes,85,Repeated failed logins in lab data
+198.51.100.24,private,No,5,Private address. Check asset ownership.
+10.10.5.23,private,No,5,Private address. Check asset ownership.
+not-an-ip,invalid,No,0,Invalid IP

@@ -1,0 +1,4 @@
+control_id,control_name,framework,owner
+AC-01,Access control policy,Internal Security,Security Manager
+IR-04,Incident handling process,Internal Security,SOC Lead
+CM-02,Baseline configuration,Internal Security,Infrastructure Lead

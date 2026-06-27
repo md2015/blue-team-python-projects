@@ -1,0 +1,4 @@
+TimeCreated,Computer,EventID,AccountName,Message
+2026-06-25 09:11:00,WIN-CLIENT01,4625,administrator,An account failed to log on
+2026-06-25 09:13:00,WIN-CLIENT01,4672,admin01,Special privileges assigned to new logon
+2026-06-25 09:20:00,WIN-CLIENT01,1102,admin01,The audit log was cleared

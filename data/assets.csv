@@ -1,0 +1,4 @@
+asset_id,asset_name,owner,criticality,internet_exposed
+A100,Student Portal Web Server,IT Operations,4,yes
+A200,Internal Wiki,Knowledge Team,2,no
+A300,Faculty File Server,Infrastructure,5,no

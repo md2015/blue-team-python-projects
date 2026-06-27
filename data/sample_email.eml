@@ -1,0 +1,9 @@
+Return-Path: <bounce@updates.example-mail.test>
+Authentication-Results: mx.example.org; spf=fail smtp.mailfrom=updates.example-mail.test; dkim=pass header.d=example-mail.test; dmarc=fail header.from=brand-example.test
+Received: from mail.example-mail.test (203.0.113.77) by mx.example.org with ESMTP id 12345 for <student@example.org>; Thu, 25 Jun 2026 09:16:00 -0400
+Reply-To: helpdesk-verify@example-support.test
+From: Example Brand <security@brand-example.test>
+To: Student <student@example.org>
+Subject: Verify your account today
+
+Safe sample message body.

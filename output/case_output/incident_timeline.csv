@@ -1,0 +1,23 @@
+timestamp,source_file,summary,context
+2026-06-25 09:17:01,log_findings.csv,1 | 2026-06-25 09:17:01 | 203.0.113.77,2026-06-25 09:17:01 web01 203.0.113.77 GET /login 401 user=admin
+2026-06-25 09:17:08,log_findings.csv,2 | 2026-06-25 09:17:08 | 203.0.113.77 | root,2026-06-25 09:17:08 web01 203.0.113.77 GET /login 401 user=root
+2026-06-25 09:18:30,log_findings.csv,3 | 2026-06-25 09:18:30 | 198.51.100.24,2026-06-25 09:18:30 web01 198.51.100.24 GET /dashboard 200 user=samira
+,failed_login_findings.csv,203.0.113.77 | 3 | 3 | Alert | Repeated failed logins,
+,failed_login_findings.csv,192.0.2.15 | 1 | 1 | Watch | Below threshold,
+,ioc_matches.csv,data/case_study/auth.log | 1 | 203.0.113.77 | ip | high,Jun 25 09:14:01 web01 sshd[1011]: Failed password for invalid user admin from 203.0.113.77 port 53321 ssh2
+,ioc_matches.csv,data/case_study/auth.log | 2 | 203.0.113.77 | ip | high,Jun 25 09:14:08 web01 sshd[1018]: Failed password for root from 203.0.113.77 port 53325 ssh2
+,ioc_matches.csv,data/case_study/auth.log | 3 | 203.0.113.77 | ip | high,Jun 25 09:14:13 web01 sshd[1021]: Failed password for devops from 203.0.113.77 port 53327 ssh2
+,ioc_matches.csv,data/case_study/iocs.csv | 2 | 203.0.113.77 | ip | high,"203.0.113.77,ip,high"
+,ioc_matches.csv,data/case_study/iocs.csv | 3 | strange-bonus-verify.xyz | domain | medium,"strange-bonus-verify.xyz,domain,medium"
+,ioc_matches.csv,data/case_study/iocs.csv | 4 | secure-update-login.example.com | domain | medium,"secure-update-login.example.com,domain,medium"
+,ioc_matches.csv,data/case_study/proxy.log | 1 | secure-update-login.example.com | domain | medium,2026-06-25 09:17:02 user=samira src=10.10.5.23 url=https://secure-update-login.example.com/session?id=443 status=200
+,ioc_matches.csv,data/case_study/proxy.log | 3 | strange-bonus-verify.xyz | domain | medium,2026-06-25 09:19:33 user=samira src=10.10.5.23 url=http://strange-bonus-verify.xyz/download status=302
+,ioc_matches.csv,data/case_study/web.log | 1 | 203.0.113.77 | ip | high,2026-06-25 09:17:01 web01 203.0.113.77 GET /login 401 user=admin
+,ioc_matches.csv,data/case_study/web.log | 2 | 203.0.113.77 | ip | high,2026-06-25 09:17:08 web01 203.0.113.77 GET /login 401 user=root
+,url_dns_evidence.csv,secure-update-login.example.com | url_domain | 1 | 20 | lure wording,https://secure-update-login.example.com/session?id=443
+,url_dns_evidence.csv,secure-update-login.example.com | domain | 1 | 20 | lure wording,secure-update-login.example.com
+,url_dns_evidence.csv,docs.python.org | url_domain | 2 | 0 | no simple flag,https://docs.python.org/3/library/csv.html
+,url_dns_evidence.csv,docs.python.org | domain | 2 | 0 | no simple flag,docs.python.org
+,url_dns_evidence.csv,csv.html | domain | 2 | 0 | no simple flag,csv.html
+,url_dns_evidence.csv,strange-bonus-verify.xyz | url_domain | 3 | 45 | review TLD; lure wording,http://strange-bonus-verify.xyz/download
+,url_dns_evidence.csv,strange-bonus-verify.xyz | domain | 3 | 45 | review TLD; lure wording,strange-bonus-verify.xyz

@@ -1,0 +1,4 @@
+timestamp,host,event_id,meaning,severity,action,account,message
+2026-06-25 09:11:00,WIN-CLIENT01,4625,Failed logon,Medium,Useful for brute force and password spray review.,administrator,An account failed to log on
+2026-06-25 09:13:00,WIN-CLIENT01,4672,Special privileges assigned,High,Privileged logon deserves attention.,admin01,Special privileges assigned to new logon
+2026-06-25 09:20:00,WIN-CLIENT01,1102,Audit log cleared,High,Investigate immediately.,admin01,The audit log was cleared
